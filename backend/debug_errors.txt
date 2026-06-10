@@ -1,0 +1,8 @@
+2026-05-02T03:07:00.598Z - CreateLog Error: Error: Unknown column 'moderator' in 'field list'
+    at PromisePool.query (D:\Projects\elog book\backend\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at exports.createLog (D:\Projects\elog book\backend\controllers\logController.js:44:35)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2026-05-02T03:07:44.829Z - CreateLog Error: Error: Unknown column 'moderator' in 'field list'
+    at PromisePool.query (D:\Projects\elog book\backend\node_modules\mysql2\lib\promise\pool.js:36:22)
+    at exports.createLog (D:\Projects\elog book\backend\controllers\logController.js:44:35)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

@@ -1,0 +1,5 @@
+{
+  "name": "NMC CBME Digital Logbook",
+  "description": "A regulatory-compliant, multi-tenant digital logbook and compliance management system for medical colleges in India, aligned with NMC CBME guidelines.",
+  "requestFramePermissions": []
+}

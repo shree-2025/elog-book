@@ -1,0 +1,10 @@
+id
+section_id
+name
+description
+competency_id
+requires_evidence
+max_entries
+display_order
+status
+created_at

@@ -1,0 +1,86 @@
+{
+  "depts": [
+    {
+      "id": 1,
+      "name": "general medical"
+    },
+    {
+      "id": 2,
+      "name": "general surgery"
+    },
+    {
+      "id": 9,
+      "name": "MBBS, MD."
+    },
+    {
+      "id": 3,
+      "name": "OBGYN"
+    },
+    {
+      "id": 4,
+      "name": "pediatrics"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Student User",
+      "department": "General Medicine"
+    },
+    {
+      "id": 7,
+      "name": "parikshit Chaudhari",
+      "department": "General Medicine"
+    },
+    {
+      "id": 16,
+      "name": "uououo",
+      "department": "General Medicine"
+    },
+    {
+      "id": 21,
+      "name": "uduiwe",
+      "department": "General Medicine"
+    },
+    {
+      "id": 23,
+      "name": "ayush",
+      "department": "General Medicine"
+    },
+    {
+      "id": 27,
+      "name": "llllllll",
+      "department": "MBBS"
+    },
+    {
+      "id": 32,
+      "name": "Prathmesh",
+      "department": "MBBS"
+    },
+    {
+      "id": 33,
+      "name": "Sync Test User",
+      "department": "MBBS"
+    },
+    {
+      "id": 34,
+      "name": "dwug",
+      "department": "MBBS"
+    },
+    {
+      "id": 35,
+      "name": "Kartik More",
+      "department": "pediatrics"
+    },
+    {
+      "id": 36,
+      "name": "Sahil",
+      "department": "MBBS, MD."
+    },
+    {
+      "id": 37,
+      "name": "Rohit  ",
+      "department": "MBBS, MD."
+    }
+  ]
+}

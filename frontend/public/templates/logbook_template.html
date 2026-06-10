@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <style>
+        :root {
+            --brand-primary: #1a365d;
+            --brand-secondary: #475569;
+            --page-width: 210mm;
+            --page-height: 297mm;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0f172a;
+            font-family: "Times New Roman", Times, serif;
+            counter-reset: page;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .page {
+            width: var(--page-width) !important;
+            min-height: var(--page-height) !important;
+            background: white;
+            margin: 0 auto;
+            position: relative;
+            box-sizing: border-box;
+            page-break-after: always !important;
+            page-break-inside: avoid !important;
+            display: block;
+            border: none;
+        }
+
+        /* Screen only styling for separation */
+        @media screen {
+            body {
+                background: #0f172a;
+                padding: 20px 0;
+            }
+
+            .page {
+                margin-bottom: 40px;
+                box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+                border: 1px solid #334155;
+            }
+        }
+
+        .page-header {
+            text-align: center;
+            font-size: 16pt;
+            font-weight: 800;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+            color: #000;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .page {
+                margin: 0;
+                border: none;
+                box-shadow: none;
+            }
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 10px;
+        }
+
+        th {
+            background-color: var(--brand-primary);
+            color: white;
+        }
+
+        /* Typography */
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--brand-primary);
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: var(--brand-secondary);
+        }
+
+        .section-header {
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--brand-primary);
+            padding-bottom: 10px;
+            color: var(--brand-primary);
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Page 1 start-->
+    <div class="page" id="section-1" style="padding: 40px; box-sizing: border-box; text-align: center;">
+        <div
+            style="height: 275mm; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #000; padding: 50px 40px; border-radius: 4px; box-sizing: border-box;">
+
+            <div class="upper-content" style="display: flex; flex-direction: column; align-items: center;">
+
+                <div class="institute-details">
+                    <h2 id="college-name-main"
+                        style="font-size: 27pt; font-weight: 700; color: #000; margin-bottom: 25px; text-transform: uppercase;">
+                        [COLLEGE_NAME]
+                    </h2>
+                    <div id="college-address-main"
+                        style="font-size: 14pt; font-weight: 600; color: #444; margin-bottom: 20px; text-transform: uppercase;">
+                        [ADDRESS]
+                    </div>
+
+                </div>
+
+
+                <div class="college-logo-container" style="text-align: center; margin: 35px 0;">
+                    <img id="college-logo" src="your-logo.png" style="
+                        height: 200px;
+                        width: auto;
+                        object-fit: contain;
+                        display: block;
+                        margin: 0 auto;
+                    "
+                        onerror="this.style.display='none'; document.getElementById('logo-placeholder').style.display='flex';">
+                    <div id="logo-placeholder"
+                        style="width: 150px; height: 150px; border: 4px double #cbd5e1; border-radius: 50%; display: none; align-items: center; justify-content: center; font-size: 10pt; color: #64748b; margin: 0 auto;">
+                        Logo Placeholder
+                    </div>
+
+                </div>
+                <div class="header-section" style="margin-top: 25px;">
+                    <h2 style="font-size: 27pt; font-weight: 700; color: #000; text-transform: capitalize;">
+                        Department of <span id="department-name-main">[DEPARTMENT]</span>
+                    </h2>
+                    <h2
+                        style="font-size: 25pt; font-weight: 700; color: #000; margin-top: 15px; text-transform: uppercase; letter-spacing: 2px;">
+                        LOG BOOK
+                    </h2>
+                    <p style="font-size: 18pt; font-weight: 700; color: #000; margin-top: 15px; ">
+                        for
+                    </p>
+                    <p style="font-size: 20pt; font-weight: 700; color: #000; margin-top: 15px; letter-spacing: 2px;">
+                        Postgraduate Student
+                    </p>
+                </div>
+                <div class="footer-details" style="padding-bottom: 20px;margin-top: 15px;">
+                    <p style="font-size: 22pt; font-weight: 700; color: #000; margin: 0; letter-spacing: 1px;">
+                        Batch <span id="batch-year-main">202_</span>
+                    </p>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+    <!-- Page 1 end-->
+
+
+    <!-- Page 2 start-->
+    <div class="page" id="section-preface" style="padding: 40px; box-sizing: border-box; text-align: center;">
+        <div
+            style="height: 275mm; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #000; padding: 50px 40px; border-radius: 4px; box-sizing: border-box;">
+
+            <div class="upper-content" style="display: flex; flex-direction: column; align-items: center;">
+
+                <div style="text-align:center; font-size:30px; font-weight:bold; margin-bottom:40px; ">
+                    Preface
+                </div>
+
+
+                <div class="preface-text" style="text-align:justify; font-size:18px; ">
+
+                    The Medical Council of India has revised the post-graduate medical education curriculum so that the
+                    Indian
+                    Medical Graduate (IMG) is able to recognize “Health for all” as a national goal. He/she should also
+                    be able
+                    to fulfil his/her societal obligations. The revised curriculum has specified the competencies that a
+                    student
+                    must attain and clearly defined teaching learning strategies for the same. With this goal in mind,
+                    early
+                    clinical exposure, integrated teaching, skill development, AETCOM and self-directed learning have
+                    been
+                    introduced. There would be emphasis on communication skills, basic clinical skills and
+                    professionalism.There
+                    is a paradigm shift from the traditional didactic classroom-based teaching to learning environments
+                    where
+                    there is emphasis on learning by exploring, questioning, applying, discussing, analysing,
+                    reflecting,
+                    collaborating and doing. The recognition of this need is enshrined by a greatly enhanced allocation
+                    of time
+                    to these methods and also the assessment techniques. With this view in mind the log book has been
+                    designed
+                    as per the guidelines of competency Based curriculum.
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+    </div>
+    <!-- Page 2 end-->
+
+    <!-- Page 3 start-->
+    <div class="page" id="section-certificate" style="padding: 40px; box-sizing: border-box; text-align: center;">
+        <div
+            style="height: 275mm; display: flex; flex-direction: column; justify-content: space-between; border: 1px solid #000; padding: 50px 40px; border-radius: 4px; box-sizing: border-box;">
+
+            <div class="upper-content" style="display: flex; flex-direction: column; align-items: center;">
+
+                <div
+                    style="text-align:center; font-size:30px; font-weight:bold; letter-spacing:4px; text-decoration:underline; color:var(--brand-primary); margin-bottom:40px;">
+                    CERTIFICATE</div>
+
+
+                <div style="font-size:17px; line-height:2; text-align:justify; max-width:800px;">
+
+                    <p style="text-indent: 40px;">
+                        This is to certify that
+                        <span id="cert-student-name" style="font-weight:bold; font-size:18px;  padding:0 8px;">
+                            __________
+                        </span>,
+                        admitted in the academic year
+                        <span id="cert-admission-year" style="font-weight:bold;  padding:0 6px;">
+                            __________
+                        </span>,
+                        has successfully completed all the required logbook entries as prescribed under the postgraduate
+                        training program in the Department of
+                        <span id="cert-subject" style="font-weight:bold;  padding:0 6px;">
+                            __________
+                        </span>.
+                    </p>
+
+                    <p>
+                        The logbook has been thoroughly verified, and all entries have been duly approved in accordance
+                        with institutional guidelines.
+                    </p>
+
+                </div>
+
+                <div
+                    style="margin-top:30px; font-size:16px; display:flex; flex-direction:column; align-items:flex-end; padding-right: 20px; gap:10px;">
+                    <div style="display:flex; width:280px;"><span
+                            style="font-weight:bold; width:60px; text-align:left;">Date:</span><span
+                            style="flex:1; border-bottom:1px solid #000;"></span></div>
+                    <div style="display:flex; width:280px;"><span
+                            style="font-weight:bold; width:60px; text-align:left;">Place:</span><span
+                            style="flex:1; border-bottom:1px solid #000;"></span></div>
+                </div>
+
+                <div
+                    style="margin-top:60px; display:flex; justify-content:space-between; align-items:flex-start; page-break-inside:avoid; gap:40px; padding: 0 10px;">
+                    <!-- <div style="text-align:center; flex:1;">
+                        <div id="cert-guide-name"
+                            style="font-size:13px; margin-top:8px; margin-bottom:4px; font-style:italic; padding-bottom:8px; white-space:nowrap;">
+                             ______________</div>
+                        <div
+                            style="border-top:1px solid #000; padding-top:8px; font-size:14px; font-weight:bold; white-space:nowrap;">
+                            Guide</div>
+                        <div style="font-size:13px; margin-top:8px; white-space:nowrap;">Department of <br><span
+                                id="cert-guide-dept">______________</span></div>
+                        
+                        
+                    </div>
+                    <div style="text-align:center; flex:1;">
+                        <div id="cert-coguide-name"
+                            style="font-size:13px; margin-top:8px; margin-bottom:4px; font-style:italic; padding-bottom:8px; white-space:nowrap;">
+                             ______________</div>
+                        <div
+                            style="border-top:1px solid #000; padding-top:8px; font-size:14px; font-weight:bold; white-space:nowrap;">
+                            Co-Guide</div>
+                        <div style="font-size:13px; margin-top:8px; white-space:nowrap;">Department of <br><span
+                                id="cert-coguide-dept">______________</span></div>
+                      
+                        
+                    </div> -->
+                    <div style="text-align:center; flex:1;">
+                        <div id="cert-hod-name"
+                            style="font-size:13px; margin-top:8px; margin-bottom:4px; font-style:italic; padding-bottom:8px;  white-space:nowrap;">
+                            ______________</div>
+                        <div
+                            style="border-top:1px solid #000; padding-top:8px; font-size:14px; font-weight:bold; white-space:nowrap;">
+                            Head of Department</div>
+                        <div style="font-size:13px; margin-top:8px; white-space:nowrap;">Department of <span
+                                id="cert-hod-dept">______________</span></div>
+
+
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+    </div>
+
+    <!-- Page 3 end-->
+
+    <!-- Page 4 start-->
+    <!-- Bio-Data of the Candidate Page -->
+    <div class="page" id="section-biodata"
+        style="height: 275mm; padding:40px 50px; box-sizing:border-box; font-family:'Times New Roman', serif; position: relative; border: 1px solid transparent;">
+        <div
+            style="text-align:center; font-size:24px; font-weight:bold; margin-bottom:40px; text-decoration: underline;">
+            BIO-DATA OF THE CANDIDATE
+        </div>
+
+        <div style="display: flex; gap: 40px; margin-bottom: 40px; align-items: flex-start;">
+            <div style="flex: 1;">
+                <table style="width: 100%; border-collapse: collapse; font-size: 16px;">
+                    <tr style="height: 50px;">
+                        <td style="font-weight: bold; width: 150px; vertical-align: middle;">Name:</td>
+                        <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                            id="bio-name">_________________</td>
+                    </tr>
+                    <tr style="height: 50px;">
+                        <td style="font-weight: bold; vertical-align: middle;">Date of Birth:</td>
+                        <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                            id="bio-dob">_________________</td>
+                    </tr>
+                    <tr style="height: 50px;">
+                        <td style="font-weight: bold; vertical-align: middle;">Mobile No.:</td>
+                        <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                            id="bio-mobile">_________________</td>
+                    </tr>
+                    <tr style="height: 50px;">
+                        <td style="font-weight: bold; vertical-align: middle;">Email:</td>
+                        <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                            id="bio-email">_________________</td>
+                    </tr>
+                </table>
+            </div>
+            <div
+                style="width: 130px; height: 160px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; overflow: hidden; background: #fff; flex-shrink: 0; box-shadow: 2px 2px 5px rgba(0,0,0,0.1);">
+                <img id="bio-student-photo" src="" style="width: 100%; height: 100%; object-fit: cover;"
+                    onerror="this.style.display='none'">
+                <div id="bio-photo-placeholder"
+                    style="font-size: 12px; color: #666; text-align: center; padding: 10px;">Passport Size Photo</div>
+            </div>
+        </div>
+
+        <div
+            style="font-size: 18px; font-weight: bold; margin-bottom: 25px; border-bottom: 2px solid #000; padding-bottom: 5px; width: fit-content;">
+            Academic Records:</div>
+
+        <table style="width: 100%; border-collapse: collapse; font-size: 16px; margin-bottom: 40px;">
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; width: 220px; vertical-align: middle;">MBBS College:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-mbbs-college">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">MBBS University:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-mbbs-university">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">Registration Number:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-reg-no">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">Registration Date:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-reg-date">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">Council Name:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-medical-council">_________________</td>
+            </tr>
+        </table>
+
+        <div
+            style="font-size: 18px; font-weight: bold; margin-bottom: 25px; border-bottom: 2px solid #000; padding-bottom: 5px; width: fit-content;">
+            Post-Graduate Details:</div>
+
+        <table style="width: 100%; border-collapse: collapse; font-size: 16px; margin-bottom: 40px;">
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; width: 220px; vertical-align: middle;">PG Joining Date:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-pg-joining">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">Expected PG End Date:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-pg-end">_________________</td>
+            </tr>
+            <tr style="height: 50px;">
+                <td style="font-weight: bold; vertical-align: middle;">Name of the Guide:</td>
+                <td style="border-bottom: 1px solid #000; padding: 0 10px; vertical-align: middle; font-weight: bold;"
+                    id="bio-guide">_________________</td>
+            </tr>
+        </table>
+
+        <div style="font-size: 17px; font-weight: bold; margin-bottom: 15px;">Address:</div>
+        <div style="border-bottom: 1px solid #000; min-height: 100px; font-size: 17px; line-height: 1.8; padding: 10px; font-weight: bold;"
+            id="bio-address"></div>
+    </div>
+    <!-- Page 4 end-->
+
+    <!-- Page 5 start-->
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+[{"id":1,"name":"general medical"},{"id":2,"name":"general surgery"},{"id":9,"name":"MBBS, MD."},{"id":3,"name":"OBGYN"},{"id":4,"name":"pediatrics"}]

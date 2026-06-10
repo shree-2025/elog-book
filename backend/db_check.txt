@@ -1,0 +1,94 @@
+Counts: [
+  {
+    "department_id": 4,
+    "c": 1
+  },
+  {
+    "department_id": 9,
+    "c": 2
+  }
+]
+HODs: [
+  {
+    "user_id": 3,
+    "department_id": 4
+  },
+  {
+    "user_id": 3,
+    "department_id": 9
+  }
+]
+Students in Users Table: [
+  {
+    "id": 1,
+    "name": "Student User",
+    "role": "STUDENT",
+    "department": "General Medicine"
+  },
+  {
+    "id": 7,
+    "name": "parikshit Chaudhari",
+    "role": "STUDENT",
+    "department": "General Medicine"
+  },
+  {
+    "id": 16,
+    "name": "uououo",
+    "role": "STUDENT",
+    "department": "General Medicine"
+  },
+  {
+    "id": 21,
+    "name": "uduiwe",
+    "role": "STUDENT",
+    "department": "General Medicine"
+  },
+  {
+    "id": 23,
+    "name": "ayush",
+    "role": "STUDENT",
+    "department": "General Medicine"
+  },
+  {
+    "id": 27,
+    "name": "llllllll",
+    "role": "STUDENT",
+    "department": "MBBS"
+  },
+  {
+    "id": 32,
+    "name": "Prathmesh",
+    "role": "STUDENT",
+    "department": "MBBS"
+  },
+  {
+    "id": 33,
+    "name": "Sync Test User",
+    "role": "STUDENT",
+    "department": "MBBS"
+  },
+  {
+    "id": 34,
+    "name": "dwug",
+    "role": "STUDENT",
+    "department": "MBBS"
+  },
+  {
+    "id": 35,
+    "name": "Kartik More",
+    "role": "STUDENT",
+    "department": "pediatrics"
+  },
+  {
+    "id": 36,
+    "name": "Sahil",
+    "role": "STUDENT",
+    "department": "MBBS, MD."
+  },
+  {
+    "id": 37,
+    "name": "Rohit  ",
+    "role": "STUDENT",
+    "department": "MBBS, MD."
+  }
+]
