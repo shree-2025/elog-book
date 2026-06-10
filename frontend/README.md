@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="eLogbook Banner" src="image.png" />
 </div>
 
 # NMC CBME Digital Logbook (eLogbook) — Frontend
@@ -78,8 +78,8 @@ VITE_API_URL=http://localhost:5002/api
 
 ## 🖼️ Image asset used in this README
 
-This README uses a GitHub user-attachment banner image for visual representation:
-* **Source URL:** `https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6`
-* **Alt text:** `GHBanner`
+This README uses a local repository image for the banner illustration:
+* **Source Path:** `../backend/image.png`
+* **Alt text:** `eLogbook Banner`
 * **Layout dimensions:** `1200` width × `475` height (pixels)
 
